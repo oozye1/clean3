@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cleaner Pro</string>
+    <!-- Home titles -->
+    <string name="dashboard">Dashboard</string>
+    <string name="deep_clean">Deep Clean</string>
+    <string name="cpu_cooler">CPU Cooler</string>
+    <string name="battery_saver">Battery Saver</string>
+    <string name="game_booster">Game Booster</string>
+    <string name="app_manager">App Manager</string>
+    <string name="media_cleaner">Media Cleaner</string>
+    <string name="privacy_security">Privacy &amp; Security</string>
+    <string name="automation">Automation</string>
+    <string name="reports">Reports</string>
+    <string name="settings">Settings</string>
+
+    <!-- Buttons and labels -->
+    <string name="scan">Scan</string>
+    <string name="clean">Clean</string>
+    <string name="optimize">Optimize</string>
+    <string name="cool_down">Cool Down</string>
+    <string name="extend_battery">Extend Battery</string>
+    <string name="boost">Boost</string>
+    <string name="uninstall">Uninstall</string>
+    <string name="delete_selected">Delete Selected</string>
+    <string name="start_game">Start Game</string>
+
+    <!-- Misc -->
+    <string name="cpu_temp">CPU Temp</string>
+    <string name="battery_health">Battery Health</string>
+    <string name="network_speed">Network Speed</string>
+    <string name="storage_used">Storage Used</string>
+    <string name="ram_used">RAM Used</string>
+    <string name="no_items_found">No items found</string>
+</resources>

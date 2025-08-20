@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.cleanerpro.ui.home.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/cpuCoolerFragment"
+        android:name="com.example.cleanerpro.ui.cpu.CpuCoolerFragment"
+        android:label="CPU Cooler"
+        tools:layout="@layout/fragment_cpu_cooler" />
+
+    <fragment
+        android:id="@+id/batterySaverFragment"
+        android:name="com.example.cleanerpro.ui.battery.BatterySaverFragment"
+        android:label="Battery Saver"
+        tools:layout="@layout/fragment_battery_saver" />
+
+    <fragment
+        android:id="@+id/deepCleanFragment"
+        android:name="com.example.cleanerpro.ui.clean.DeepCleanFragment"
+        android:label="Deep Clean"
+        tools:layout="@layout/fragment_deep_clean" />
+
+    <fragment
+        android:id="@+id/gameBoosterFragment"
+        android:name="com.example.cleanerpro.ui.booster.GameBoosterFragment"
+        android:label="Game Booster"
+        tools:layout="@layout/fragment_game_booster" />
+
+    <fragment
+        android:id="@+id/appManagerFragment"
+        android:name="com.example.cleanerpro.ui.appmanager.AppManagerFragment"
+        android:label="App Manager"
+        tools:layout="@layout/fragment_app_manager" />
+
+    <fragment
+        android:id="@+id/mediaCleanerFragment"
+        android:name="com.example.cleanerpro.ui.media.MediaCleanerFragment"
+        android:label="Media Cleaner"
+        tools:layout="@layout/fragment_media_cleaner" />
+
+    <fragment
+        android:id="@+id/privacySecurityFragment"
+        android:name="com.example.cleanerpro.ui.privsec.PrivacySecurityFragment"
+        android:label="Privacy &amp; Security"
+        tools:layout="@layout/fragment_privacy_security" />
+
+    <fragment
+        android:id="@+id/automationFragment"
+        android:name="com.example.cleanerpro.ui.automation.AutomationFragment"
+        android:label="Automation"
+        tools:layout="@layout/fragment_automation" />
+
+    <fragment
+        android:id="@+id/reportsFragment"
+        android:name="com.example.cleanerpro.ui.reports.ReportsFragment"
+        android:label="Reports"
+        tools:layout="@layout/fragment_reports" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.cleanerpro.ui.settings.SettingsFragment"
+        android:label="Settings"
+        tools:layout="@layout/fragment_settings" />
+
+</navigation>
